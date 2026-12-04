@@ -1,1 +1,2 @@
 ```
+"Hi everyone, this year on the DevOps Infra side, we focused on stabilizing the CI/CD pipeline and improving automation for our builds and deployments. We onboarded several pipelines onto the shared infra, reduced manual steps, and kept production deployments running smoothly with fewer incidents. We're now extending this to more teams and tightening up security and cost controls. Happy to dive into details offline. Thank you."
